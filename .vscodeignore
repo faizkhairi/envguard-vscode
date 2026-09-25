@@ -3,3 +3,5 @@ node_modules/**
 tsconfig.json
 .gitignore
 *.ts
+dist/**/*.test.js
+dist/**/*.test.js.map
