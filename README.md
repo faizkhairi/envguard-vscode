@@ -1,15 +1,18 @@
 # EnvGuard for VS Code
 
-Inline diagnostics for environment variables -- find missing, unused, and undocumented env vars without leaving your editor.
+[![CI](https://github.com/faizkhairi/envguard-vscode/actions/workflows/ci.yml/badge.svg)](https://github.com/faizkhairi/envguard-vscode/actions/workflows/ci.yml)
+[![VS Marketplace version](https://badgen.net/vs-marketplace/v/faizkhairi.envguard-vscode)](https://marketplace.visualstudio.com/items?itemName=faizkhairi.envguard-vscode)
+
+Inline diagnostics for environment variables: find missing, unused, and undocumented env vars without leaving your editor.
 
 ## Features
 
-- **Missing vars** -- env vars referenced in code but not in `.env.example` (error)
-- **Unused vars** -- vars in `.env.example` but never referenced in code (warning)
-- **Undocumented vars** -- vars in `.env` but not in `.env.example` (info)
-- **Empty vars** -- vars defined in `.env` with no value (warning)
-- **Quick fixes** -- add missing vars to `.env.example` with one click
-- **Multi-language** -- scans `.ts`, `.js`, `.vue`, `.svelte`, `.py`, `.go`, and more
+- **Missing vars**: env vars referenced in code but not in `.env.example` (error)
+- **Unused vars**: vars in `.env.example` but never referenced in code (warning)
+- **Undocumented vars**: vars in `.env` but not in `.env.example` (info)
+- **Empty vars**: vars defined in `.env` with no value (warning)
+- **Quick fixes**: add missing vars to `.env.example` with one click
+- **Multi-language**: scans `.ts`, `.js`, `.vue`, `.svelte`, `.py`, `.go`, and more
 
 ## How It Works
 

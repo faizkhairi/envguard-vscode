@@ -1,7 +1,7 @@
 {
   "name": "envguard-vscode",
   "displayName": "EnvGuard - Env Var Auditor",
-  "description": "Inline diagnostics for environment variables -- find missing, unused, and undocumented env vars without leaving your editor",
+  "description": "Inline diagnostics for environment variables: find missing, unused, and undocumented env vars without leaving your editor",
   "version": "1.0.0",
   "publisher": "faizkhairi",
   "author": "Faiz Khairi <ifaizkhairi@gmail.com>",
